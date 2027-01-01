@@ -1516,6 +1516,12 @@ pub fn topics() -> Vec<Topic> {
                     about: "Raycasts, closest points and collision tests for triangle meshes."
                 },
                 Project {
+                    name: "blood-map"
+                    url: "https://github.com/chungjung-d/blood-map"
+                    kind: .Program
+                    about: "Draws maps from MapLibre styles on the CPU, as pictures or in a window, with labels, 3D buildings, terrain and a globe."
+                },
+                Project {
                     name: "gyrase"
                     url: "https://github.com/zaydiscold/gyrase"
                     kind: .Program
